@@ -158,6 +158,8 @@ body{
 .identity-socials{display:grid;grid-template-columns:1fr 1fr;gap:14px;order:1}
 .identity-socials a{display:flex;align-items:center;gap:12px;min-height:54px;padding:14px 18px;background:#000;color:white;border-radius:99px;font-size:14px;font-weight:500;transition:background .2s}
 .identity-socials a:hover{background:#333}
+.identity-socials a[data-track="linkedin-click"]{background:#0a66c2}
+.identity-socials a[data-track="linkedin-click"]:hover{background:#004182}
 .identity-socials svg{width:20px;height:20px;flex:0 0 20px}
 .identity-social-arrow{margin-left:auto;font-size:17px}
 @media(max-width:1279px) and (min-width:701px){.home-mosaic>.identity-tile{grid-row:auto}.identity-tile{gap:28px}.identity-affiliation{min-height:170px}.identity-affiliations{flex:none}}
