@@ -166,10 +166,3 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 @media(max-width:850px){.home-overview{grid-template-columns:1fr 1fr}.overview-card{padding:22px}.overview-work{grid-column:1/-1;grid-row:auto}.about-intro,.about-actions{margin-left:202px}.contact-page{margin-left:202px}.experience-list{max-width:none}}
 @media(max-width:620px){.site-nav{gap:2px;padding:4px}.site-nav a{font-size:12px;padding:9px 11px;gap:5px}.page-heading{padding:50px 0 40px}.page-heading h1{font-size:52px}.home-overview{grid-template-columns:1fr;gap:18px}.overview-work,.overview-contact{grid-column:auto}.overview-card{padding:24px;border-radius:22px}.overview-work .demo-frame{margin-top:22px}.about-intro,.about-actions{margin-left:0}.about-intro p{font-size:18px}.contact-page{margin-left:0;padding-top:8px;padding-bottom:70px}.page-main>section:last-of-type,.page-main>.home-overview,.page-main>.about-actions,.page-main>.text-link{margin-bottom:42px}.home-contact-links>a{font-size:21px}.preview-tabs{margin-bottom:20px}.overview-work .preview-description{min-height:0}.page-main>.text-link{align-self:flex-start}}
 @media(max-width:360px){.site-nav a{font-size:11.5px;padding-inline:7px}.page-heading h1{font-size:46px}.overview-card{padding:20px}.preview-tab{padding-inline:9px;font-size:10.5px}.home-contact-links>a{font-size:18px}}
-
-/* Retained resume and privacy controls. */
-.footer-links{display:flex;flex-wrap:wrap;gap:18px;justify-content:flex-end}
-.case-content [data-analytics-toggle]{border:1px solid var(--line);border-radius:99px;padding:11px 19px;background:var(--white);color:var(--blue-deep);font-size:13px}
-.case-content .small-note{font-size:12px;margin-top:16px}
-.restore-detail-list{padding-left:20px;color:var(--muted);line-height:1.8}
-@media(max-width:620px){.footer-links{gap:12px}.site-footer{flex-wrap:wrap}}
